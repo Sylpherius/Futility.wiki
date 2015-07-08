@@ -6,71 +6,40 @@ Survive as long as possible. The fuzz' will fall down and it is your goal to pre
 This game uses basic physics and 4 buttons which are in the shape of mushrooms. There are two fuzz' (currently) that will fall down, and they contain one of 4 colors in their eyes. The mushrooms will have corresponding colors, and the correct color must be tapped in order to give the fuzz' a boost upwards. If a color is pressed that neither fuzz has, then it is game over. The fuzz' will change color randomly each time the correct color is pressed respectively.
 
 ### Level Design
-Levels should be focused around a single puzzle that either introduces a new mechanic, tests the players recall of an old mechanic, or combines mechanics to create a more challenging experience.
-
-Since the controls rely on swipes and not a joystick like normal platformers, levels should be laid out horizontally. Levels should not force a player to backtrack. It is best to design levels so the player can flow through them without having to repeatedly stop.
-
+There is only one level in this game, as the main point is to survive as long as possible.
 
 ## Technical
 ### Scenes
-* Main Menu (needs continue button to avoid level select when possible)
-* Level Select
+* Main Menu
 * Gameplay
 
 ### Controls/Input
-* Swipe based controls
-  * Swipe left/right to move left/right
-  * Swipe up to jump
-  * Tap to cancel movement
-  * When near ladder, swipe up/down to climb
-  * Tap and hold to rewind time
-
+* Tap-based controls
+  * Tap the correct mushroom to boost a fuzz up
 ### Classes/CCBs
 * Scenes
   * Main Menu
-  * Level Select
   * Gameplay
 * Nodes/Sprites
-  * Entity (abstract superclass)
-    * Player
-    * Enemy
-  * WorldObject (abstract superclass)
-    * Bacon
-    * Keys
-    * Gates
+  * Fuzz
 
 
 ## MVP Milestones
-### Week 1 (7/7 - 7/11/2014)
-* Implement platformer physics
-  * Add gravity to all entities/objects
-  * Entity movement
-    * Jump
-    * Climbing
-    * Resolve player/enemy death
-* Control scheme for player
+### Week 1 (7/13 - 7/17/2015)
+* Add a simple tutorial
+* Try to find sounds for leaves rustling and a clear, constant ring
 
-### Week 2 (7/14 - 7/18/2014) - _finishing a playable build_
-* Implement keys and gates
-* Rewind implementation -- get started on this ASAP!!
-  * Start implementing objects immune to rewind
+### Week 2 (7/20 - 7/14/2015) 
+* Animate the background for gameplay
+* Edit the background for the Main Menu
 
-### Week 3 (7/21 - 7/25/2014)
-* Finish and polish rewind implementation
-* Level design -- playtest often!!
-* Save user data -- how many bacon collected in each level
+### Week 3 (7/27 - 7/31/2015)
+* Add settings to stop music
+* Improve transitions between scenes
 
-### Week 4 (7/28 - 8/1/2014) - _finishing core gameplay_
-* Refine levels -- playtest even more often!!
-* Refine control scheme
+### Week 4 (8/3 - 8/7/2015) - _finishing core gameplay_
+* Maybe refine the fuzz itself through animations or better graphics
+* Perhaps add in some ambient background things for the gameplay (wind, rain, etc?)
 
-### Week 5 (8/4 - 8/8/2014)
-* Level select scene
-* Determine what other polish is needed
-
-### Week 6 (8/11 - 8/15/2014) - _finishing the polish_
-* Work on rewinding particle effects
-* Integrate analytics
-* Screenshots
-* Write game description for App store
-* Play around with Apportable to see if Android release is feasible
+### Week 5 (8/10 - 8/14/2015)
+* Add a shop to add customizations to the fuzz' or the background
