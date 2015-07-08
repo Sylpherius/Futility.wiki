@@ -25,21 +25,21 @@ There is only one level in this game, as the main point is to survive as long as
 
 
 ## MVP Milestones
-### Week 1 (7/13 - 7/17/2015)
+### Week 3 (7/13 - 7/17/2015)
 * Add a simple tutorial
 * Turn the fuzz' into saplings when they hit the ground
 
-### Week 2 (7/20 - 7/14/2015) 
+### Week 4 (7/20 - 7/14/2015) 
 * Animate the background for gameplay
 * Edit the background for the Main Menu
 
-### Week 3 (7/27 - 7/31/2015)
+### Week 5 (7/27 - 7/31/2015)
 * Add settings to stop music
 * Improve transitions between scenes
 
-### Week 4 (8/3 - 8/7/2015) 
+### Week 6 (8/3 - 8/7/2015) 
 * Maybe refine the fuzz itself through animations or better graphics
 * Perhaps add in some ambient background things for the gameplay (wind, rain, etc?)
 
-### Week 5 (8/10 - 8/14/2015)
+### Week 7 (8/10 - 8/14/2015)
 * Add a shop to add customizations to the fuzz' or the background
