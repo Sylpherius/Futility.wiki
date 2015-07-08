@@ -1,1 +1,1 @@
-Welcome to the Dusk wiki!
+Welcome to the Futility wiki!
