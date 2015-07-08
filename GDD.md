@@ -37,7 +37,7 @@ There is only one level in this game, as the main point is to survive as long as
 * Add settings to stop music
 * Improve transitions between scenes
 
-### Week 4 (8/3 - 8/7/2015) - _finishing core gameplay_
+### Week 4 (8/3 - 8/7/2015) 
 * Maybe refine the fuzz itself through animations or better graphics
 * Perhaps add in some ambient background things for the gameplay (wind, rain, etc?)
 
