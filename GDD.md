@@ -27,7 +27,7 @@ There is only one level in this game, as the main point is to survive as long as
 ## MVP Milestones
 ### Week 1 (7/13 - 7/17/2015)
 * Add a simple tutorial
-* Try to find sounds for leaves rustling and a clear, constant ring
+* Turn the fuzz' into saplings when they hit the ground
 
 ### Week 2 (7/20 - 7/14/2015) 
 * Animate the background for gameplay
