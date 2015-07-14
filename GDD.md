@@ -53,6 +53,7 @@ There is only one level in this game, as the main point is to survive as long as
   * Refine the fuzz itself through animations or better graphics
 * Add a shop to add customizations to the fuzz' or the background
 * Game Icon
+* Look into IAP
 
 ### Week 8
 * Screenshots / Descriptions
