@@ -30,14 +30,18 @@ There is only one level in this game, as the main point is to survive as long as
 * Add a simple tutorial
 * Turn the fuzz'(objects) into saplings when they hit the ground
 * Add in separate highscores for different game difficulties
+* Fix gameplay mechanics after the 2x -> 4x switch
 
 ### Week 5 (7/20 - 7/14/2015) 
-* Fix the background assets to get rid of that right side bar of color blarghiness
-* Edit the background for the Main Menu
+* Try to fix some visual issues when switching between devices
+* Improve the UI
+* Give it to random people to test (most likely improve tutorial)
 
 ### Week 6 (7/27 - 7/31/2015)
 * Add settings to stop music
 * Improve transitions between scenes
+* Implement other modes?
+* Get more user input
 
 ### Week 7 (8/3 - 8/7/2015) 
 * Maybe refine the fuzz itself through animations or better graphics
