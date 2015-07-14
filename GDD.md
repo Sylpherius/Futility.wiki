@@ -29,6 +29,7 @@ There is only one level in this game, as the main point is to survive as long as
 ### Week 3 (7/13 - 7/17/2015)
 * Add a simple tutorial
 * Turn the fuzz'(objects) into saplings when they hit the ground
+* Add in separate highscores for different game difficulties
 
 ### Week 4 (7/20 - 7/14/2015) 
 * Fix the background assets to get rid of that right side bar of color blarghiness
