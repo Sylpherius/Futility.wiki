@@ -21,8 +21,11 @@ There is only one level in this game, as the main point is to survive as long as
 * Scenes
   * Main Menu
   * Gameplay
+  * Tutorial
+  * Settings
 * Nodes/Sprites
   * Fuzz
+  * Sapling
 
 
 ## MVP Milestones
