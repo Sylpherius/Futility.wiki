@@ -26,6 +26,7 @@ There is only one level in this game, as the main point is to survive as long as
 * Nodes/Sprites
   * Fuzz
   * Sapling
+  * Mushroom
 
 
 ## MVP Milestones
