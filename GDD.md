@@ -48,6 +48,8 @@ There is only one level in this game, as the main point is to survive as long as
 ### Week 6 
 * Expand game modes (WIP)
 * Add settings to stop music
+* Improve the "second chance" feature
+* Polish potentially "damaged" art assets
 * Improve transitions between scenes
 * Perhaps add in some ambient background things for the gameplay (wind, rain, etc?)
 * Playtesting / Feedback
