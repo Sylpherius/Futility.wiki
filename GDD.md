@@ -58,8 +58,7 @@ There is only one level in this game, as the main point is to survive as long as
 * Polish
   * Refine the fuzz itself through animations or better graphics
 * Add a donation button
-* Game Icon
-* Look into IAP
+* Add easter eggs
 
 ### Week 8
 * Screenshots / Descriptions
